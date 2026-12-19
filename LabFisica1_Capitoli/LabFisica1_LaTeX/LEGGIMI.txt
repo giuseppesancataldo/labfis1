@@ -1,0 +1,1 @@
+Estrarre tutto lo ZIP in una cartella. Aprire index.html con Chrome o Edge. Le lezioni 2–10 sono bozze iniziali, con grafici interattivi e modifica visuale della teoria. Salvare i file esportati nella stessa cartella. La lezione 1 conserva il prototipo ampliato. Colab richiede Internet. I dati sono simulati. Non è un manuale definitivo.
